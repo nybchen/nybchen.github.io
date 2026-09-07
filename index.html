@@ -302,6 +302,7 @@
         }
 
         .experience-time {
+            margin: 0;
             color: var(--accent);
             font-size: clamp(0.95rem, 2vw, 1.125rem);
             font-weight: 500;
@@ -339,7 +340,44 @@
 
         @media (max-width: 520px) {
             .experience-item {
-                grid-template-columns: 1fr;
+                display: flex;
+                flex-direction: column;
+                gap: 0.2rem;
+                -webkit-text-size-adjust: 100%;
+                text-size-adjust: 100%;
+            }
+
+            .experience-detail {
+                display: contents;
+            }
+
+            .experience-role {
+                order: 1;
+            }
+
+            .experience-time {
+                order: 3;
+                padding-top: 0;
+                white-space: nowrap;
+            }
+
+            .experience-meta {
+                order: 2;
+            }
+
+            .experience-note {
+                order: 4;
+            }
+
+            .experience-time,
+            .experience-note {
+                color: var(--accent);
+                font-family: inherit;
+                font-size: 0.875rem;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 1.45;
+                letter-spacing: normal;
             }
         }
 
@@ -435,8 +473,8 @@
                     <h3 class="section-title hidden" data-lang="zh">经历</h3>
                     <ul class="experience-list">
                         <li class="experience-item">
-                            <span class="experience-time" data-lang="en">Sep 2026 -<br>Present</span>
-                            <span class="experience-time hidden" data-lang="zh">2026年9月 -<br>至今</span>
+                            <p class="experience-time" data-lang="en">Sep 2026 - Present</p>
+                            <p class="experience-time hidden" data-lang="zh">2026年9月 - 至今</p>
                             <div class="experience-detail">
                                 <p class="experience-role" data-lang="en">Undergraduate Research Assistant</p>
                                 <p class="experience-role hidden" data-lang="zh">本科研究助理</p>
@@ -447,8 +485,8 @@
                             </div>
                         </li>
                         <li class="experience-item">
-                            <span class="experience-time" data-lang="en">May 2026 -<br>Aug 2026</span>
-                            <span class="experience-time hidden" data-lang="zh">2026年5月 -<br>2026年8月</span>
+                            <p class="experience-time" data-lang="en">May 2026 - Aug 2026</p>
+                            <p class="experience-time hidden" data-lang="zh">2026年5月 - 2026年8月</p>
                             <div class="experience-detail">
                                 <p class="experience-role" data-lang="en">Robot Learning Engineer</p>
                                 <p class="experience-role hidden" data-lang="zh">算法工程师</p>
@@ -459,8 +497,8 @@
                             </div>
                         </li>
                         <li class="experience-item">
-                            <span class="experience-time" data-lang="en">Mar 2025 -<br>Aug 2025</span>
-                            <span class="experience-time hidden" data-lang="zh">2025年3月 -<br>2025年8月</span>
+                            <p class="experience-time" data-lang="en">Mar 2025 - Aug 2025</p>
+                            <p class="experience-time hidden" data-lang="zh">2025年3月 - 2025年8月</p>
                             <div class="experience-detail">
                                 <p class="experience-role" data-lang="en">Student Research Assistant</p>
                                 <p class="experience-role hidden" data-lang="zh">学生研究助理</p>
@@ -477,8 +515,8 @@
                     <h3 class="section-title hidden" data-lang="zh">教育</h3>
                     <ul class="experience-list">
                         <li class="experience-item">
-                            <span class="experience-time" data-lang="en">2025 -<br>2029</span>
-                            <span class="experience-time hidden" data-lang="zh">2025年 -<br>2029年</span>
+                            <p class="experience-time" data-lang="en">2025 - 2029</p>
+                            <p class="experience-time hidden" data-lang="zh">2025年 - 2029年</p>
                             <div class="experience-detail">
                                 <p class="experience-role" data-lang="en"><a href="https://www.cmu.edu" target="_blank" rel="noopener noreferrer">Carnegie Mellon University</a></p>
                                 <p class="experience-role hidden" data-lang="zh"><a href="https://www.cmu.edu" target="_blank" rel="noopener noreferrer">卡耐基梅隆大学</a></p>
